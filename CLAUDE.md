@@ -14,13 +14,18 @@ No build step, no dependencies, no server required — each game is a single sel
 
 ## Git & GitHub Workflow
 
-After every meaningful change: commit with a clean message and push.
+**Claude must commit and push after every meaningful unit of work** — a new feature, a bug fix, a significant edit. Do not batch up multiple changes into one commit at the end.
 
 ```bash
 git add <file>
 git commit -m "short description of what changed"
 git push
 ```
+
+Commit message rules:
+- Lowercase, imperative tense ("add enemy respawn", not "Added enemy respawn")
+- Specific — describe what changed and why if non-obvious
+- No generic messages like "update file" or "fix stuff"
 
 GitHub CLI is installed at `~/.local/bin/gh` (not on system PATH).
 Remote: `https://github.com/DidiRaggio/claude_code` (branch: `master`).
